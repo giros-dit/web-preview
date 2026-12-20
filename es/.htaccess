@@ -1,0 +1,8 @@
+<filesMatch "\.(html|htm|js|css)$">
+  FileETag None
+  <ifModule mod_headers.c>
+     Header unset ETag
+     Header set Cache-Control "must-revalidate"
+  </ifModule>
+</filesMatch>
+Redirect "/~giros/es/project/ectics/" "https://www.dit.upm.es/~giros/project/ectics/"

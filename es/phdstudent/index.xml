@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Phdstudents on </title>
+    <link>https://giros-dit.github.io/web-preview/phdstudent/</link>
+    <description>Recent content in Phdstudents on </description>
+    <generator>Hugo</generator>
+    <language>es</language>
+    <lastBuildDate>Thu, 07 Mar 2024 18:00:00 +0200</lastBuildDate>
+    <atom:link href="https://giros-dit.github.io/web-preview/phdstudent/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ignacio Domínguez Martínez-Casanueva</title>
+      <link>https://giros-dit.github.io/web-preview/phdstudent/i.dominguezm/</link>
+      <pubDate>Thu, 07 Mar 2024 18:00:00 +0200</pubDate>
+      <guid>https://giros-dit.github.io/web-preview/phdstudent/i.dominguezm/</guid>
+      <description>&lt;p&gt;Ignacio Domínguez Martínez-Casanueva es estudiante del programa de doctorado en Ingeniería de Sistemas Telemáticos en la Universidad Politécnica de Madrid (UPM), España. Actualmente trabaja como investigador en el equipo de Exploración Tecnológica en la Unidad GCTIO, Telefónica. Sus actuales temas de investigación se centran en knowledge graphs, gobierno del dato y gestión de redes.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

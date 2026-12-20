@@ -1,0 +1,4 @@
+<IfModule mod_expires.c>
+# disable caching for this directory mod_expires for this directory
+ExpiresActive off
+</IfModule>

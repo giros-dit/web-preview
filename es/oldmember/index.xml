@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Oldmembers on </title>
+    <link>https://giros-dit.github.io/web-preview/oldmember/</link>
+    <description>Recent content in Oldmembers on </description>
+    <generator>Hugo</generator>
+    <language>es</language>
+    <lastBuildDate>Wed, 01 Jan 2020 18:00:00 +0200</lastBuildDate>
+    <atom:link href="https://giros-dit.github.io/web-preview/oldmember/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Andrés Cárdenas Córdova</title>
+      <link>https://giros-dit.github.io/web-preview/oldmember/andres.cardenasc/</link>
+      <pubDate>Wed, 01 Jan 2020 18:00:00 +0200</pubDate>
+      <guid>https://giros-dit.github.io/web-preview/oldmember/andres.cardenasc/</guid>
+      <description>&lt;p&gt;Andrés Cárdenas obtuvo la maestría en ingeniería de Redes y Servicios Telemáticos en la Universidad Politécnica de Madrid, España, donde actualmente cursa el doctorado en el Departamento de Ingeniería de Servicios Telemáticos (DIT). Fue becado por la Secretaría de Educación Superior, Ciencia, Tecnología e Innovación (SENESCYT) por parte del Gobierno del Ecuador. Es autor de artículos científicos publicados en revistas y congresos. Sus investigaciones se centran en los entornos NFV/SDN, Network Slicing y Cloud Computing y Redes 5G.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>María Belén Jiménez</title>
+      <link>https://giros-dit.github.io/web-preview/oldmember/mb.jimenez/</link>
+      <pubDate>Wed, 01 Jan 2020 18:00:00 +0200</pubDate>
+      <guid>https://giros-dit.github.io/web-preview/oldmember/mb.jimenez/</guid>
+      <description>&lt;p&gt;Ingeniera en Sistemas, mención Telemática. Cuenta con un MBA y desde el año 2007 ha participado en múltiples proyectos de implementación de ingeniería telemática en el ámbito: hidrocarburífero, aeronáutico y social de Ecuador. Obtuvo una beca de la Secretaría de Educación Superior, Ciencia, Tecnología e Innovación (SENESCYT) por parte del Gobierno Ecuatoriano. Actualmente, su investigación se enfoca en Seguridad de Redes Definidas por Software y Virtualización de Funciones de Red.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Carlos Ramos Nespereira</title>
+      <link>https://giros-dit.github.io/web-preview/oldmember/carlos.ramosn/</link>
+      <pubDate>Tue, 12 Jul 2016 15:52:22 +0200</pubDate>
+      <guid>https://giros-dit.github.io/web-preview/oldmember/carlos.ramosn/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Encarnación Pastor Martín</title>
+      <link>https://giros-dit.github.io/web-preview/oldmember/encarna.pastor/</link>
+      <pubDate>Tue, 12 Jul 2016 15:52:22 +0200</pubDate>
+      <guid>https://giros-dit.github.io/web-preview/oldmember/encarna.pastor/</guid>
+      <description>&lt;p&gt;Encarna Pastor received the M.S. and Ph.D. degrees&#xA;in computer science from the Universidad Politécnica&#xA;de Madrid (UPM), Madrid, Spain, in 1980 and 1988,&#xA;respectively. She is currently a Full Professor at UPM,&#xA;specializing in the fields of computer networking,&#xA;multimedia applications, and Internet technologies.&#xA;Her current research interests include content delivery&#xA;networks, multimedia networking, and quality of&#xA;experience.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
