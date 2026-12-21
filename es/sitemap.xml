@@ -3,7 +3,7 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://giros-dit.github.io/web-preview/es/</loc>
-    <lastmod>2025-10-01T00:00:00+00:00</lastmod>
+    <lastmod>2027-03-01T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -41,6 +41,97 @@
                 href="https://giros-dit.github.io/web-preview/es/project/"
                 />
   </url><url>
+    <loc>https://giros-dit.github.io/web-preview/es/publication/2027-03_daniel.gonzalez.sanchez_eswa_79/</loc>
+    <lastmod>2027-03-01T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://giros-dit.github.io/web-preview/en/publication/2027-03_daniel.gonzalez.sanchez_eswa_79/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://giros-dit.github.io/web-preview/es/publication/2027-03_daniel.gonzalez.sanchez_eswa_79/"
+                />
+  </url><url>
+    <loc>https://giros-dit.github.io/web-preview/es/publication/</loc>
+    <lastmod>2027-03-01T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://giros-dit.github.io/web-preview/en/publication/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://giros-dit.github.io/web-preview/es/publication/"
+                />
+  </url><url>
+    <loc>https://giros-dit.github.io/web-preview/es/publication/2027-01_aitor.encinas.alonso_comnet_80/</loc>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://giros-dit.github.io/web-preview/en/publication/2027-01_aitor.encinas.alonso_comnet_80/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://giros-dit.github.io/web-preview/es/publication/2027-01_aitor.encinas.alonso_comnet_80/"
+                />
+  </url><url>
+    <loc>https://giros-dit.github.io/web-preview/es/publication/2026-12_c.lentisco_access_82/</loc>
+    <lastmod>2026-12-01T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://giros-dit.github.io/web-preview/en/publication/2026-12_c.lentisco_access_82/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://giros-dit.github.io/web-preview/es/publication/2026-12_c.lentisco_access_82/"
+                />
+  </url><url>
+    <loc>https://giros-dit.github.io/web-preview/es/publication/2026-11_ignacio.soto_commag_81/</loc>
+    <lastmod>2026-11-01T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://giros-dit.github.io/web-preview/en/publication/2026-11_ignacio.soto_commag_81/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://giros-dit.github.io/web-preview/es/publication/2026-11_ignacio.soto_commag_81/"
+                />
+  </url><url>
+    <loc>https://giros-dit.github.io/web-preview/es/publication/2026-01_jorge.martin.perez_tnsm_76/</loc>
+    <lastmod>2026-01-01T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://giros-dit.github.io/web-preview/en/publication/2026-01_jorge.martin.perez_tnsm_76/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://giros-dit.github.io/web-preview/es/publication/2026-01_jorge.martin.perez_tnsm_76/"
+                />
+  </url><url>
+    <loc>https://giros-dit.github.io/web-preview/es/publication/2026-01_jorge.martin.perez_iotj_78/</loc>
+    <lastmod>2026-01-01T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://giros-dit.github.io/web-preview/en/publication/2026-01_jorge.martin.perez_iotj_78/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://giros-dit.github.io/web-preview/es/publication/2026-01_jorge.martin.perez_iotj_78/"
+                />
+  </url><url>
     <loc>https://giros-dit.github.io/web-preview/es/project/across/</loc>
     <lastmod>2023-01-01T00:00:00+01:00</lastmod>
     <xhtml:link
@@ -65,45 +156,6 @@
                 rel="alternate"
                 hreflang="es"
                 href="https://giros-dit.github.io/web-preview/es/project/remote_driver/"
-                />
-  </url><url>
-    <loc>https://giros-dit.github.io/web-preview/es/publication/</loc>
-    <lastmod>2025-10-01T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://giros-dit.github.io/web-preview/en/publication/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="es"
-                href="https://giros-dit.github.io/web-preview/es/publication/"
-                />
-  </url><url>
-    <loc>https://giros-dit.github.io/web-preview/es/publication/2025-10_jorge.martin.perez_iotj_78/</loc>
-    <lastmod>2025-10-01T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://giros-dit.github.io/web-preview/en/publication/2025-10_jorge.martin.perez_iotj_78/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="es"
-                href="https://giros-dit.github.io/web-preview/es/publication/2025-10_jorge.martin.perez_iotj_78/"
-                />
-  </url><url>
-    <loc>https://giros-dit.github.io/web-preview/es/publication/2025-09_jorge.martin.perez_tnsm_76/</loc>
-    <lastmod>2025-09-01T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://giros-dit.github.io/web-preview/en/publication/2025-09_jorge.martin.perez_tnsm_76/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="es"
-                href="https://giros-dit.github.io/web-preview/es/publication/2025-09_jorge.martin.perez_tnsm_76/"
                 />
   </url><url>
     <loc>https://giros-dit.github.io/web-preview/es/project/aeros/</loc>

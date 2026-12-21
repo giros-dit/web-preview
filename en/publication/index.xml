@@ -6,20 +6,48 @@
     <description>Recent content in Publications on </description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 01 Oct 2025 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 01 Mar 2027 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://giros-dit.github.io/web-preview/en/publication/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Time-Sensitive IIoT Flows over Wi-Fi: a Network Calculus Approach</title>
-      <link>https://giros-dit.github.io/web-preview/en/publication/2025-10_jorge.martin.perez_iotj_78/</link>
-      <pubDate>Wed, 01 Oct 2025 00:00:00 +0000</pubDate>
-      <guid>https://giros-dit.github.io/web-preview/en/publication/2025-10_jorge.martin.perez_iotj_78/</guid>
+      <title>A linked data digital twin for model-driven network management</title>
+      <link>https://giros-dit.github.io/web-preview/en/publication/2027-03_daniel.gonzalez.sanchez_eswa_79/</link>
+      <pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+      <guid>https://giros-dit.github.io/web-preview/en/publication/2027-03_daniel.gonzalez.sanchez_eswa_79/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Delay and burst bounds in transport network slices for QoS assurance</title>
+      <link>https://giros-dit.github.io/web-preview/en/publication/2027-01_aitor.encinas.alonso_comnet_80/</link>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <guid>https://giros-dit.github.io/web-preview/en/publication/2027-01_aitor.encinas.alonso_comnet_80/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Evaluating Schema Normalization in LLM-Assisted SOC Agents Under Telemetry Schema Drift</title>
+      <link>https://giros-dit.github.io/web-preview/en/publication/2026-12_c.lentisco_access_82/</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://giros-dit.github.io/web-preview/en/publication/2026-12_c.lentisco_access_82/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Remote Driver: An Architecture for Remote Driving Services</title>
+      <link>https://giros-dit.github.io/web-preview/en/publication/2026-11_ignacio.soto_commag_81/</link>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://giros-dit.github.io/web-preview/en/publication/2026-11_ignacio.soto_commag_81/</guid>
       <description></description>
     </item>
     <item>
       <title>Optimal Scaling and Offloading for Sustainable Provision of Reliable V2N Services in Dynamic and Static Scenarios</title>
-      <link>https://giros-dit.github.io/web-preview/en/publication/2025-09_jorge.martin.perez_tnsm_76/</link>
-      <pubDate>Mon, 01 Sep 2025 00:00:00 +0000</pubDate>
-      <guid>https://giros-dit.github.io/web-preview/en/publication/2025-09_jorge.martin.perez_tnsm_76/</guid>
+      <link>https://giros-dit.github.io/web-preview/en/publication/2026-01_jorge.martin.perez_tnsm_76/</link>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>https://giros-dit.github.io/web-preview/en/publication/2026-01_jorge.martin.perez_tnsm_76/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Time-Sensitive IIoT Flows over Wi-Fi: a Network Calculus Approach</title>
+      <link>https://giros-dit.github.io/web-preview/en/publication/2026-01_jorge.martin.perez_iotj_78/</link>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>https://giros-dit.github.io/web-preview/en/publication/2026-01_jorge.martin.perez_iotj_78/</guid>
       <description></description>
     </item>
     <item>
@@ -51,7 +79,7 @@
       <description></description>
     </item>
     <item>
-      <title>Towards Building a Digital Twin for Network Operation and Management</title>
+      <title>Towards Building a Digital Twin for Network Operations and Management</title>
       <link>https://giros-dit.github.io/web-preview/en/publication/2025-03_daniel.gonzalez.sanchez_ojcoms_73/</link>
       <pubDate>Sat, 01 Mar 2025 00:00:00 +0000</pubDate>
       <guid>https://giros-dit.github.io/web-preview/en/publication/2025-03_daniel.gonzalez.sanchez_ojcoms_73/</guid>
